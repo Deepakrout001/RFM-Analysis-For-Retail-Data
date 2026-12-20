@@ -30,6 +30,7 @@ The project also explores customer spending patterns based on age groups and mar
 ## Dataset Description
 
 The project uses two datasets:
+
 **1. Customer Master Data**
 - CustomerID
 - Gender
